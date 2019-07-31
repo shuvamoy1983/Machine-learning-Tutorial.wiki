@@ -25,6 +25,9 @@ Unsupervised learning classified into two categories of algorithms:
 Clustering: Clustering is an important concept when it comes to unsupervised learning. It mainly deals with finding a structure or pattern in a collection of uncategorized data. Clustering algorithms will process your data and find natural clusters(groups) if they exist in the data. You can also modify how many clusters your algorithms should identify. It allows you to adjust the granularity of these groups.
 
 A clustering problem is where you want to discover the inherent groupings in the data, such as grouping customers by purchasing behavior.
+
+Usage examples: market segmentation, social networks analysis, organize computing clusters, astronomical data analysis, image compression, etc.
+
 # 
 Association: An association rule learning problem is where you want to discover rules that describe large portions of your data, such as people that buy X also tend to buy Y.
 
